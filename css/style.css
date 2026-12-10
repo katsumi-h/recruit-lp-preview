@@ -67,3 +67,13 @@ html{scroll-behavior:smooth}
 /* 「詳しい時給はこちら」で文字の途中にすき間が出ていたので、ボタンの中を1つの文として並べる */
 .perk .more a{display:inline-block}
 .perk .more a::after{display:inline-block;margin-left:9px;vertical-align:.15em}
+/* 2026-12-11 Claude の直し（本人の画像4枚の指示） */
+/* 1. 「こんなことが気になっていませんか」は横に並べず縦に1列に並べる */
+.concerns .checks{grid-template-columns:1fr;max-width:680px;margin-inline:auto}
+.concerns .checks li,.concerns .checks li:nth-child(4),.concerns .checks li:nth-child(4):last-child,.concerns .checks li:last-child{grid-column:auto!important;justify-content:flex-start;min-height:0}
+@media(min-width:600px){.concerns .checks{gap:16px}.concerns .checks li{padding:22px 26px}}
+/* 2. 時給・交通費・制服の箱の絵は外した（AI っぽく見えるため。html から消した） */
+/* 3. 「こんな方に合う仕事です」の箇条書きを真ん中に寄せる（中の文は左そろえのまま） */
+.suitable .checks{width:fit-content;max-width:100%;margin-inline:auto}
+/* 4. 「応募はこちらから」にも、ほかの節と同じ薄い色の背景を付ける */
+.sec.entry{background:var(--pale)}
