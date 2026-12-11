@@ -77,3 +77,11 @@ html{scroll-behavior:smooth}
 .suitable .checks{width:fit-content;max-width:100%;margin-inline:auto}
 /* 4. 「応募はこちらから」にも、ほかの節と同じ薄い色の背景を付ける */
 .sec.entry{background:var(--pale)}
+/* 2026-12-11 Claude の直し（本人の文言の指示） */
+/* 制服の箱の「退社するときは返却」を注意書きの形にする */
+.perk-note{margin-top:8px;font-size:.88em;color:#666}
+/* 「こんな方に合う仕事です」の長くした2つは、2行目の説明を細い字で小さく出す */
+.suitable .checks li{align-items:flex-start}
+.suitable .checks .ic{margin-top:3px}
+.suit-sub{display:block;margin-top:4px;font-size:16px;font-weight:400;line-height:1.8}
+@media(max-width:599px){.suitable .checks .ic{margin-top:2px}.suit-sub{font-size:15px}}
